@@ -8,7 +8,7 @@
 
 # Devón Barrett
 
-**`Software Developer | Linux Enthusiast | Homelabber`**
+**`Software Developer | Linux Enthusiast | Homelabber (in-training)`**
 
 [Email](mailto:devonthedeveloper@outlook.com) | [LinkedIn](https://bit.ly/Barrett-LinkedIn) | [GitHub](https://github.com/ChariotRed)
 
